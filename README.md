@@ -1,4 +1,4 @@
-Summary – Student AI Helpdesk Chatbot
+Student AI Helpdesk Chatbot
 This project is a Student AI Helpdesk Chatbot developed using Python, Flask, HTML, CSS, JavaScript, and Machine Learning.
 It helps students get instant answers to common college-related questions.
 Main features
