@@ -1,4 +1,4 @@
-# Ai-chatbot-for-students-qurries-
+# Ai-chatbot-for-students-queries-
 print("Also try Visualize to understand code.")
 from flask import Flask, request, jsonify, render_template_string
 from sklearn.feature_extraction.text import TfidfVectorizer
