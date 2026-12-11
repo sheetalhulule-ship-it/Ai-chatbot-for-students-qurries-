@@ -1,0 +1,131 @@
+[
+  {
+    "tag": "greeting",
+    "patterns": [
+      "hello",
+      "hi",
+      "hey",
+      "good morning",
+      "good afternoon",
+      "good evening"
+    ],
+    "response": "Hello! Welcome to the Student Help Chatbot. Ask me about admissions, courses, fees, scholarships, internships, or placements."
+  },
+  {
+    "tag": "admission",
+    "patterns": [
+      "how can I get admission",
+      "how do I apply for admission",
+      "what is the admission process",
+      "when do admissions start",
+      "which documents are needed for admission",
+      "admission details"
+    ],
+    "response": "Sample admission information: Check the college admission notice and eligibility criteria, complete the application form, upload the required documents, and follow the official instructions. Confirm dates and document requirements with your college admission office."
+  },
+  {
+    "tag": "courses",
+    "patterns": [
+      "what courses are available",
+      "which courses does the college offer",
+      "tell me about departments",
+      "what branches are available",
+      "courses and departments",
+      "is information technology available"
+    ],
+    "response": "Sample course information: The college may offer programs in areas such as Information Technology, Computer Engineering, and other disciplines. Please check the official college prospectus for the actual course list and intake."
+  },
+  {
+    "tag": "fees",
+    "patterns": [
+      "what are the fees",
+      "tell me the fee structure",
+      "how can I pay college fees",
+      "where do I pay fees",
+      "is there an installment facility",
+      "fees details"
+    ],
+    "response": "Sample fee information: Fees depend on the course and applicable category. Please contact the college accounts office or check the official fee notice for the current amount, payment dates, and accepted payment methods."
+  },
+  {
+    "tag": "scholarship",
+    "patterns": [
+      "are scholarships available",
+      "how can I apply for scholarship",
+      "tell me about scholarships",
+      "what scholarship schemes are there",
+      "scholarship information",
+      "financial assistance for students"
+    ],
+    "response": "Sample scholarship information: Students may be eligible for government or institutional scholarships depending on the scheme's rules. Check the official scholarship portal and college scholarship section for eligibility, deadlines, and required documents."
+  },
+  {
+    "tag": "timings",
+    "patterns": [
+      "what are college timings",
+      "when does college start",
+      "what time are lectures",
+      "college opening time",
+      "when does college close",
+      "class timings"
+    ],
+    "response": "Sample timing information: Lecture and office timings can differ by department and academic year. Please check your current timetable or contact the college office for confirmed timings."
+  },
+  {
+    "tag": "internship",
+    "patterns": [
+      "are internships available",
+      "how do I get an internship",
+      "does the college provide internships",
+      "internship opportunities",
+      "where can I find internship information",
+      "internship guidance"
+    ],
+    "response": "Sample internship information: Check notices from the training and placement cell, department announcements, and approved internship platforms. Confirm eligibility, deadlines, and whether an opportunity is officially recognized."
+  },
+  {
+    "tag": "placement",
+    "patterns": [
+      "tell me about placements",
+      "what is the placement process",
+      "which companies visit campus",
+      "how can I prepare for placement",
+      "placement information",
+      "does the college have a placement cell"
+    ],
+    "response": "Sample placement information: Contact the training and placement cell for current placement schedules, eligibility rules, company visits, and verified placement statistics. Prepare your resume, aptitude, communication, and technical skills."
+  },
+  {
+    "tag": "contact",
+    "patterns": [
+      "how can I contact the college",
+      "college contact details",
+      "where is the college located",
+      "what is the college address",
+      "office phone number",
+      "contact information"
+    ],
+    "response": "Sample contact information: Please use the phone number, email address, and postal address published on your college's official website. Add your verified college contact details to dataset/faqs.json before submitting."
+  },
+  {
+    "tag": "thanks",
+    "patterns": [
+      "thank you",
+      "thanks",
+      "thank you so much",
+      "that helped",
+      "okay thanks"
+    ],
+    "response": "You're welcome! Feel free to ask another student-related question."
+  },
+  {
+    "tag": "goodbye",
+    "patterns": [
+      "bye",
+      "goodbye",
+      "see you",
+      "talk to you later"
+    ],
+    "response": "Goodbye! Best wishes for your studies."
+  }
+]
