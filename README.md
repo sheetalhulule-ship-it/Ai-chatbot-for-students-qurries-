@@ -1,28 +1,54 @@
-Student AI Helpdesk Chatbot
-This project is a Student AI Helpdesk Chatbot developed using Python, Flask, HTML, CSS, JavaScript, and Machine Learning.
-It helps students get instant answers to common college-related questions.
-Main features
-Admissions: Provides admission-related information.
-Courses: Answers questions about available courses.
-Fees: Provides fee and scholarship information.
-Internships: Guides students about internship opportunities.
-Placements: Provides placement-related information.
-Contact: Guides students to college contact details.
-Greetings: Responds to greetings and thank-you messages.
-Technologies used
-Python – Main programming language.
-Flask – Web application framework.
-TF-IDF – Converts text into numerical features.
-Logistic Regression – Predicts the category of student questions.
-HTML and CSS – Designs the chatbot interface.
-JavaScript – Handles user interaction.
-JSON – Exchanges messages between frontend and backend.
-Working process
-Student enters a question.
-TF-IDF converts the question into numerical features.
-Logistic Regression predicts the question category.
-The chatbot selects a suitable predefined response.
-Flask sends the response to the website.
-The answer is displayed in the chat window.
-Conclusion
-The Student AI Helpdesk Chatbot makes communication between students and colleges easier by providing quick, automated answers to frequently asked questions. It reduces repetitive work for college staff and improves students' access to basic college information.
+AI Chatbot for Student Queries
+Project type: Minor project
+Status: Beginner-friendly demonstration project
+1. Introduction
+This web-based chatbot answers common student questions about admissions, courses, fees, scholarships, college timings, internships, placements, and contact information.
+2. Technologies
+Python
+Flask
+HTML, CSS, JavaScript
+Natural Language Processing (NLP)
+TF-IDF Vectorizer
+Logistic Regression
+JSON FAQ dataset
+3. Project structure
+AI-Chatbot-for-Student-Queries/
+├── app.py
+├── requirements.txt
+├── README.md
+├── dataset/
+│   └── faqs.json
+├── templates/
+│   └── index.html
+└── static/
+    ├── style.css
+    └── script.js
+4. Run locally
+Python 3.10 or newer is recommended.
+pip install -r requirements.txt
+python app.py
+Open http://127.0.0.1:5000 in a browser.
+On Replit, use the Run button. The app listens on the PORT environment variable and on 0.0.0.0.
+5. API endpoint
+POST /api/chat
+JSON request: {"message": "How can I apply for admission?"}
+JSON response: {"reply": "..."}
+Health check:
+GET /health
+6. Dataset editing
+Edit dataset/faqs.json. Each item has:
+tag: intent/category name
+patterns: example student questions for that intent
+response: answer returned for that intent
+Use only verified college information. The current dataset contains sample answers and must be customized before real-world use or final assessment.
+After changing the dataset, restart the app so the model retrains from the updated examples.
+7. Limitations
+This is an intent-classification FAQ chatbot, not a generative AI model. It selects the closest learned intent and returns a prepared answer. Add more varied training examples and test carefully to improve results. Do not treat the sample fee, admission, course, timing, or contact details as official college facts.
+8. Future scope
+Connect an approved college database
+Add multilingual support
+Add voice input
+Add student login
+Add an administrator interface to update FAQs
+9. Author
+Replace this line with james, second year, IT department.
