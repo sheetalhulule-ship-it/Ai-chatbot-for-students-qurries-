@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Student Help Chatbot</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <main class="page">
+    <section class="chat-card" aria-label="Student help chatbot">
+      <header class="chat-header">
+        <div class="avatar">🎓</div>
+        <div>
+          <h1>Student Help Chatbot</h1>
+          <p><span class="status-dot"></span> Online · Sample college FAQ assistant</p>
+        </div>
+      </header>
+
+      <div class="notice">
+        This is a demonstration project. Replace sample answers with verified information from your college.
+      </div>
+
+      <div id="chat-messages" class="messages" aria-live="polite">
+        <div class="message bot">
+          <div class="bubble">Hello! 👋 I'm your Student Help Chatbot. Ask me about admissions, courses, fees, scholarships, internships, or placements.</div>
+        </div>
+      </div>
+
+      <div class="suggestions" aria-label="Suggested questions">
+        <button type="button" class="suggestion">Admission process</button>
+        <button type="button" class="suggestion">Available courses</button>
+        <button type="button" class="suggestion">Placement details</button>
+      </div>
+
+      <form id="chat-form" class="composer">
+        <label class="sr-only" for="message-input">Type your question</label>
+        <input id="message-input" type="text" maxlength="500" placeholder="Type your question..." autocomplete="off" required>
+        <button id="send-button" type="submit">Send</button>
+      </form>
+      <footer>Student support · Minor project demonstration</footer>
+    </section>
+  </main>
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
